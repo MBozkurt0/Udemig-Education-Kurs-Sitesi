@@ -1,0 +1,64 @@
+.footer {
+  padding: 30px 20px 20px 70px;
+  &-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 2fr;
+    gap: 20px;
+    @include laptop {
+      grid-template-columns: 1fr 1fr;
+    }
+    @include tablet {
+      grid-template-columns: 1fr;
+    }
+  }
+  &-item {
+    h3 {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    &-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      a {
+        color: $gray;
+        @extend .transition;
+        &:hover {
+          color: $main-color;
+        }
+      }
+    }
+    .social-links {
+      display: flex;
+      align-items: center;
+      li {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: $gray;
+        @extend .flexbox;
+        @extend .transition;
+        justify-content: center !important;
+        margin-right: 10px;
+        &:hover a {
+          color: $main-color;
+          transform: translateY(-5px);
+        }
+        &:hover {
+          background-color: #fff;
+        }
+        a {
+          @extend .transition;
+          font-size: 20px;
+          color: #fff;
+        }
+      }
+    }
+  }
+  &-copyright {
+    text-align: center;
+    margin-top: 20px;
+    color: $gray;
+  }
+}

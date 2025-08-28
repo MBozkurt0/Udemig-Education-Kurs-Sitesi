@@ -1,0 +1,43 @@
+.popular {
+  h3 {
+    text-align: center;
+    font-size: $h2-font;
+    margin: 45px 0;
+    font-weight: bold;
+  }
+  &-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+  }
+  &-card {
+    cursor: pointer;
+    position: relative;
+    img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      filter: brightness(60%);
+    }
+    &-info {
+      position: absolute;
+      bottom: 40px;
+      left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      p {
+        font-size: $p-font;
+        font-weight: bold;
+        i {
+          color: $main-color;
+          font-size: 25px;
+        }
+      }
+    }
+  }
+  .btn-container {
+    text-align: center;
+    margin-top: 20px;
+  }
+}
